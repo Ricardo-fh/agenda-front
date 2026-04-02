@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 249 250 251;
+    --foreground: 15 23 42;
+    --card: 255 255 255;
+    --card-foreground: 15 23 42;
+    --primary: 220 38 38;
+    --primary-foreground: 255 255 255;
+    --secondary: 241 245 249;
+    --secondary-foreground: 15 23 42;
+    --muted: 241 245 249;
+    --muted-foreground: 100 116 139;
+    --accent: 241 245 249;
+    --accent-foreground: 15 23 42;
+    --destructive: 239 68 68;
+    --destructive-foreground: 255 255 255;
+    --border: 226 232 240;
+    --input: 226 232 240;
+    --ring: 37 99 235;
+    --radius: 0.5rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+}
+
+/* Status colors */
+.status-pending    { @apply bg-yellow-100 text-yellow-800 border-yellow-200; }
+.status-confirmed  { @apply bg-green-100 text-green-800 border-green-200; }
+.status-cancelled  { @apply bg-red-100 text-red-800 border-red-200; }
+.status-completed  { @apply bg-gray-100 text-gray-700 border-gray-200; }
+.status-no_show    { @apply bg-orange-100 text-orange-800 border-orange-200; }
